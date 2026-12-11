@@ -25,6 +25,10 @@ Click a preview to view the full-size original.
 | Chef’s Kiss | [<img src="images/seals/small/chefs-kiss-seal.png" alt="Gold-edged enamel chef seal pin saying Chef’s kiss" width="200">](images/seals/chefs-kiss-seal.png) |
 | Rubber Duck Debugging | [<img src="images/seals/small/rubber-duck-debugging-seal.png" alt="Rubber seal and yellow duck saying Quacking good fix" width="200">](images/seals/rubber-duck-debugging-seal.png) |
 | Magician | [<img src="images/seals/small/magician-seal.png" alt="Magician seal saying Abracadabra... and And it’s gone!" width="200">](images/seals/magician-seal.png) |
+| Well documented | [<img src="images/seals/small/well-documented-seal.png" alt="Librarian seal stamping a document saying Well documented" width="200">](images/seals/well-documented-seal.png) |
+| Small change, big improvement | [<img src="images/seals/small/small-change-big-improvement-seal.png" alt="Jeweller seal inspecting a code diff through a loupe saying Small change, big improvement" width="200">](images/seals/small-change-big-improvement-seal.png) |
+| Kill it with fire | [<img src="images/seals/small/kill-it-with-fire-seal.png" alt="Goggled seal aiming a blowtorch at a bug saying Kill it with fire" width="200">](images/seals/kill-it-with-fire-seal.png) |
+| This is fine | [<img src="images/seals/small/this-is-fine-seal.png" alt="Smiling seal holding a cup of tea in a burning room saying This is fine" width="200">](images/seals/this-is-fine-seal.png) |
 
 ### Using a seal
 
