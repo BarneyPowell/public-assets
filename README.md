@@ -30,6 +30,19 @@ Click a preview to view the full-size original.
 | Kill it with fire | [<img src="images/seals/small/kill-it-with-fire-seal.png" alt="Goggled seal aiming a blowtorch at a bug saying Kill it with fire" width="200">](images/seals/kill-it-with-fire-seal.png) |
 | This is fine | [<img src="images/seals/small/this-is-fine-seal.png" alt="Smiling seal holding a cup of tea in a burning room saying This is fine" width="200">](images/seals/this-is-fine-seal.png) |
 
+### Pop Culture
+
+| Seal | Preview |
+| --- | --- |
+| Doc Brown | [<img src="images/seals/small/doc-brown-seal.png" alt="Seal giving a thumbs-up dressed as Doc Brown with wild white hair and goggles" width="200">](images/seals/doc-brown-seal.png) |
+| Obi-Wan Kenobi | [<img src="images/seals/small/obi-wan-kenobi-seal.png" alt="Seal giving a thumbs-up dressed as Obi-Wan Kenobi with a blue lightsaber" width="200">](images/seals/obi-wan-kenobi-seal.png) |
+| Santa Claus | [<img src="images/seals/small/santa-claus-seal.png" alt="Seal giving a thumbs-up dressed as Santa Claus with a red hat and curly white beard" width="200">](images/seals/santa-claus-seal.png) |
+| Gandalf | [<img src="images/seals/small/gandalf-seal.png" alt="Seal giving a thumbs-up dressed as Gandalf the Grey with a glowing staff" width="200">](images/seals/gandalf-seal.png) |
+| Ellen Ripley | [<img src="images/seals/small/ellen-ripley-seal.png" alt="Seal giving a thumbs-up dressed as Ellen Ripley with Jonesy peeking out of her flight suit" width="200">](images/seals/ellen-ripley-seal.png) |
+| The Bride | [<img src="images/seals/small/the-bride-seal.png" alt="Seal giving a thumbs-up dressed as the Bride from Kill Bill in a yellow tracksuit with a katana" width="200">](images/seals/the-bride-seal.png) |
+| Captain Kathryn Janeway | [<img src="images/seals/small/captain-kathryn-janeway-seal.png" alt="Seal giving a thumbs-up dressed as Captain Janeway in a Starfleet uniform with a mug of coffee" width="200">](images/seals/captain-kathryn-janeway-seal.png) |
+| Miranda Priestly | [<img src="images/seals/small/miranda-priestly-seal.png" alt="Seal giving a thumbs-up dressed as Miranda Priestly peering over cat-eye glasses in a cerulean scarf" width="200">](images/seals/miranda-priestly-seal.png) |
+
 ### Using a seal
 
 Use this in a GitHub comment or saved reply:
