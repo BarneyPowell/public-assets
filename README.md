@@ -42,6 +42,23 @@ Click a preview to view the full-size original.
 | The Bride | [<img src="images/seals/small/the-bride-seal.png" alt="Seal giving a thumbs-up dressed as the Bride from Kill Bill in a yellow tracksuit with a katana" width="200">](images/seals/the-bride-seal.png) |
 | Captain Kathryn Janeway | [<img src="images/seals/small/captain-kathryn-janeway-seal.png" alt="Seal giving a thumbs-up dressed as Captain Janeway in a Starfleet uniform with a mug of coffee" width="200">](images/seals/captain-kathryn-janeway-seal.png) |
 | Miranda Priestly | [<img src="images/seals/small/miranda-priestly-seal.png" alt="Seal giving a thumbs-up dressed as Miranda Priestly peering over cat-eye glasses in a cerulean scarf" width="200">](images/seals/miranda-priestly-seal.png) |
+| Indiana Jones | [<img src="images/seals/small/indiana-jones-seal.png" alt="Seal dressed as Indiana Jones in a fedora with a coiled whip and golden idol" width="200">](images/seals/indiana-jones-seal.png) |
+| Seal (singer) | [<img src="images/seals/small/seal-singer-seal.png" alt="Seal dressed as the singer Seal with a microphone and a red rose on his lapel" width="200">](images/seals/seal-singer-seal.png) |
+| Dolly Parton | [<img src="images/seals/small/dolly-parton-seal.png" alt="Seal dressed as Dolly Parton in a pink rhinestone jacket with a guitar" width="200">](images/seals/dolly-parton-seal.png) |
+| Columbo | [<img src="images/seals/small/columbo-seal.png" alt="Seal dressed as Columbo in a rumpled raincoat with a pocket notebook" width="200">](images/seals/columbo-seal.png) |
+| Morpheus | [<img src="images/seals/small/morpheus-seal.png" alt="Seal dressed as Morpheus offering a red and a blue pill" width="200">](images/seals/morpheus-seal.png) |
+| Björk | [<img src="images/seals/small/bjork-seal.png" alt="Seal dressed as Björk wearing the white swan dress" width="200">](images/seals/bjork-seal.png) |
+| The Terminator | [<img src="images/seals/small/the-terminator-seal.png" alt="Seal dressed as The Terminator with a glowing red eye and a chrome thumbs-up" width="200">](images/seals/the-terminator-seal.png) |
+| The Dude | [<img src="images/seals/small/the-dude-seal.png" alt="Seal dressed as The Dude in a patterned cardigan holding a White Russian" width="200">](images/seals/the-dude-seal.png) |
+| Dr Ian Malcolm | [<img src="images/seals/small/dr-ian-malcolm-seal.png" alt="Seal dressed as Dr Ian Malcolm with a T. rex behind his shoulder" width="200">](images/seals/dr-ian-malcolm-seal.png) |
+| Fox Mulder | [<img src="images/seals/small/fox-mulder-seal.png" alt="Seal dressed as Fox Mulder shining a torch at a flying saucer" width="200">](images/seals/fox-mulder-seal.png) |
+
+### Christmas
+
+| Seal | Preview |
+| --- | --- |
+| Merry Christmas! | [<img src="images/seals/small/merry-christmas-seal.png" alt="Santa seal giving a thumbs-up above the words Merry Christmas!" width="200">](images/seals/merry-christmas-seal.png) |
+| Merry Christmas! (holographic) | [<img src="images/seals/small/merry-christmas-holographic-seal.png" alt="Holographic Santa seal giving a thumbs-up above the words Merry Christmas!" width="200">](images/seals/merry-christmas-holographic-seal.png) |
 
 ### Using a seal
 
